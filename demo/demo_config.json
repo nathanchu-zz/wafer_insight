@@ -1,0 +1,115 @@
+{
+  "wafer_column": "WaferID",
+  "target_column": "defect_density",
+  "lot_column": null,
+  "lot_regex": "^(?P<lot>.+)-(?P<wafer>\\d+)$",
+  "device_column": "device_id",
+  "inspection_time_column": "inspection_time",
+  "inspection_coverage_column": null,
+  "sampling_scheme_column": null,
+  "lot_size_column": null,
+  "row_event_time_column": null,
+  "threshold": 2.0,
+  "missing_tokens": [
+    "",
+    "X",
+    "NAN",
+    "NA",
+    "N/A",
+    "NULL",
+    "NONE",
+    "-"
+  ],
+  "zero_is_missing": true,
+  "target_zero_is_missing": true,
+  "sorter_regex": "(?i)^ST\\d+[A-Z0-9_-]*$",
+  "columns": {
+    "WaferID": {
+      "type": "id",
+      "role": "identity"
+    },
+    "device_id": {
+      "type": "categorical",
+      "role": "device"
+    },
+    "defect_density": {
+      "type": "numeric",
+      "role": "target"
+    },
+    "inspection_time": {
+      "type": "datetime",
+      "role": "timestamp",
+      "datetime_format": "ISO8601"
+    },
+    "equipment_4070_5440": {
+      "type": "categorical",
+      "role": "equipment"
+    },
+    "equipment_4070_5450": {
+      "type": "categorical",
+      "role": "equipment"
+    },
+    "end_time_4070_5440": {
+      "type": "datetime",
+      "role": "timestamp",
+      "datetime_format": "ISO8601"
+    },
+    "start_time_4070_5450": {
+      "type": "datetime",
+      "role": "timestamp",
+      "datetime_format": "ISO8601"
+    },
+    "boatslot_4074_5440": {
+      "type": "numeric",
+      "role": "slot"
+    },
+    "proc_seq_4074_5440": {
+      "type": "numeric",
+      "role": "sequence"
+    },
+    "robot_4074_5440": {
+      "type": "categorical",
+      "role": "parameter"
+    },
+    "equipment_4080_5440": {
+      "type": "categorical",
+      "role": "equipment"
+    },
+    "foupslot_4080_5440": {
+      "type": "numeric",
+      "role": "slot"
+    },
+    "pressure_4070_5440": {
+      "type": "numeric",
+      "role": "parameter"
+    }
+  },
+  "timing_intervals": [
+    {
+      "name": "queue_5440_to_5450_hours",
+      "start": "end_time_4070_5440",
+      "end": "start_time_4070_5450",
+      "unit": "hours"
+    }
+  ],
+  "sequence_groups": [],
+  "last_event_steps": [],
+  "exclude_columns": [],
+  "include_steps": null,
+  "validation_lots": null,
+  "holdout_fraction": 0.28,
+  "seed": 4070,
+  "cv_folds": 5,
+  "n_trees": 160,
+  "n_jobs": 2,
+  "min_rule_wafers": 8,
+  "min_rule_lots": 3,
+  "max_pair_features": 40,
+  "max_equipment_levels": 20,
+  "max_pair_candidates": 12000,
+  "max_tree_candidates": 1500,
+  "max_rule_depth": 3,
+  "max_findings": 30,
+  "permutation_repeats": 3,
+  "bootstrap_repeats": 1500
+}

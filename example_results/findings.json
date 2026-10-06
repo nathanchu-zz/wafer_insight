@@ -1,0 +1,1676 @@
+[
+  {
+    "kind": "equipment_pair",
+    "terms": [
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      }
+    ],
+    "rule": "equipment_4070_5440 = ET1002 AND equipment_4070_5450 = CV2002",
+    "discovery": {
+      "exposed_wafers": 61,
+      "comparison_wafers": 191,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 4.560768852459016,
+      "mean_density_comparison": 0.43478691099476435,
+      "lot_adjusted_log_effect": 1.4225544718461043,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 6.035387481897767
+    },
+    "validation": {
+      "exposed_wafers": 21,
+      "comparison_wafers": 77,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.85502380952381,
+      "mean_density_comparison": 0.5224402597402596,
+      "lot_adjusted_log_effect": 1.410139325391336,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.11688311688311688,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.330725736559833,
+      "log_effect_ci_high": 1.4908285909359742,
+      "adequate_validation_support": true,
+      "synergy_log_difference_in_differences": 1.2624214119691053,
+      "synergy_four_cell_lots": 6,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.278120473778538,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.3440716829057582,
+      "4-1234507": 1.4405252587371495,
+      "4-1234508": 1.5942721195394889,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.4527117423024505
+    },
+    "synergy_note": "Descriptive only; requires all four equipment exposure cells within lot/device. No separate significance claim.",
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F001"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 4.80269468146834
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND queue_5440_to_5450_hours > 4.80269",
+    "discovery": {
+      "exposed_wafers": 45,
+      "comparison_wafers": 207,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 4.686728888888889,
+      "mean_density_comparison": 0.72632077294686,
+      "lot_adjusted_log_effect": 1.3428303813462177,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.697146811799368
+    },
+    "validation": {
+      "exposed_wafers": 18,
+      "comparison_wafers": 80,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.959194444444445,
+      "mean_density_comparison": 0.6614737500000001,
+      "lot_adjusted_log_effect": 1.3655708236256274,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.15,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.267685999462888,
+      "log_effect_ci_high": 1.4689314849826773,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1778842678945072,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.264427565937487,
+      "4-1234507": 1.4405252587371495,
+      "4-1234508": 1.5942721195394889,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.320612552794794
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F002"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2001"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 8.692670204067914
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2001 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440__positions_from_end_observed_max <= 8.69267",
+    "discovery": {
+      "exposed_wafers": 45,
+      "comparison_wafers": 207,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 4.680431111111112,
+      "mean_density_comparison": 0.7276898550724638,
+      "lot_adjusted_log_effect": 1.340543548321224,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.687444600962882
+    },
+    "validation": {
+      "exposed_wafers": 17,
+      "comparison_wafers": 81,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 5.005488235294117,
+      "mean_density_comparison": 0.7048160493827161,
+      "lot_adjusted_log_effect": 1.3604081294362138,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.16049382716049382,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.2621673129345814,
+      "log_effect_ci_high": 1.4618612207842465,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1817227606197171,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.2650165058913392,
+      "4-1234507": 1.3968391919366177,
+      "4-1234508": 1.5942721195394889,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.323732327590368
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F003"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 5.325220330112945
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND queue_5440_to_5450_hours > 5.32522",
+    "discovery": {
+      "exposed_wafers": 43,
+      "comparison_wafers": 209,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 4.706274418604652,
+      "mean_density_comparison": 0.7601980861244019,
+      "lot_adjusted_log_effect": 1.3310449881778983,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.6471456232297585
+    },
+    "validation": {
+      "exposed_wafers": 18,
+      "comparison_wafers": 80,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.959194444444445,
+      "mean_density_comparison": 0.6614737500000001,
+      "lot_adjusted_log_effect": 1.3655708236256274,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.15,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.2736629963370658,
+      "log_effect_ci_high": 1.473040125176464,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1778842678945072,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.264427565937487,
+      "4-1234507": 1.4405252587371495,
+      "4-1234508": 1.5942721195394889,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.320612552794794
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F004"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "gt",
+        "value": 6.372976148674719
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440 > 6.37298",
+    "discovery": {
+      "exposed_wafers": 39,
+      "comparison_wafers": 213,
+      "exposed_lots": 17,
+      "paired_lots": 17,
+      "mean_density_exposed": 4.756974358974359,
+      "mean_density_comparison": 0.8250197183098591,
+      "lot_adjusted_log_effect": 1.3256782477364628,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.465911441001173
+    },
+    "validation": {
+      "exposed_wafers": 13,
+      "comparison_wafers": 85,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 5.252346153846154,
+      "mean_density_comparison": 0.8694458823529411,
+      "lot_adjusted_log_effect": 1.3408197571832028,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.2,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.243512173404075,
+      "log_effect_ci_high": 1.4444818263903487,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1817227606197171,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.2427977253469495,
+      "4-1234507": 1.443638434250062,
+      "4-1234508": 1.5415174062308792,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.2147879733588476
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F005"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__position_fraction_observed_max",
+        "op": "gt",
+        "value": 0.613186338026039
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440__position_fraction_observed_max > 0.613186",
+    "discovery": {
+      "exposed_wafers": 31,
+      "comparison_wafers": 221,
+      "exposed_lots": 17,
+      "paired_lots": 17,
+      "mean_density_exposed": 4.897916129032258,
+      "mean_density_comparison": 0.9475828054298642,
+      "lot_adjusted_log_effect": 1.314925187336826,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.421575437174823
+    },
+    "validation": {
+      "exposed_wafers": 9,
+      "comparison_wafers": 89,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 5.717066666666668,
+      "mean_density_comparison": 1.0194359550561798,
+      "lot_adjusted_log_effect": 1.3842973644689336,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.23595505617977527,
+      "p_lot_signflip": 0.03125,
+      "log_effect_ci_low": 1.2622222040626385,
+      "log_effect_ci_high": 1.5045034909228725,
+      "adequate_validation_support": true,
+      "q_bh": 0.0625
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1817227606197171,
+      "4-1234505": 1.368491366771811,
+      "4-1234507": 1.443638434250062,
+      "4-1234508": 1.6522580494271446,
+      "4-1234521": 1.4448856023860202,
+      "4-1234523": 1.2147879733588476
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F006"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 6.852890323313368
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440__positions_from_end_observed_max <= 6.85289",
+    "discovery": {
+      "exposed_wafers": 35,
+      "comparison_wafers": 217,
+      "exposed_lots": 17,
+      "paired_lots": 17,
+      "mean_density_exposed": 4.820245714285714,
+      "mean_density_comparison": 0.8872930875576036,
+      "lot_adjusted_log_effect": 1.3087700987476367,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.396197356786562
+    },
+    "validation": {
+      "exposed_wafers": 11,
+      "comparison_wafers": 87,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 5.449936363636363,
+      "mean_density_comparison": 0.9452195402298851,
+      "lot_adjusted_log_effect": 1.3706753684478359,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.21839080459770116,
+      "p_lot_signflip": 0.03125,
+      "log_effect_ci_low": 1.2430893392516855,
+      "log_effect_ci_high": 1.5144747903547513,
+      "adequate_validation_support": true,
+      "q_bh": 0.0625
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1817227606197171,
+      "4-1234505": 1.2427977253469495,
+      "4-1234507": 1.443638434250062,
+      "4-1234508": 1.6522580494271446,
+      "4-1234521": 1.488847267684294,
+      "4-1234523": 1.2147879733588476
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F007"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2001"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "le",
+        "value": 12.85163514262607
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2001 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440 <= 12.8516",
+    "discovery": {
+      "exposed_wafers": 48,
+      "comparison_wafers": 204,
+      "exposed_lots": 17,
+      "paired_lots": 17,
+      "mean_density_exposed": 4.432622916666667,
+      "mean_density_comparison": 0.7278691176470587,
+      "lot_adjusted_log_effect": 1.304493989293927,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.3785665058422145
+    },
+    "validation": {
+      "exposed_wafers": 14,
+      "comparison_wafers": 84,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.215957142857142,
+      "mean_density_comparison": 0.99,
+      "lot_adjusted_log_effect": 1.189288524177226,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.19047619047619047,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.100001905548854,
+      "log_effect_ci_high": 1.271446816285649,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1778842678945072,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.090075137824145,
+      "4-1234507": 0.9572369969785202,
+      "4-1234508": 1.2971510542604272,
+      "4-1234521": 1.2079817305909595,
+      "4-1234523": 1.3222637489003533
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F008"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2001"
+      },
+      {
+        "feature": "robot_4074_5440",
+        "op": "ne",
+        "value": "B"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2001 AND robot_4074_5440 != B AND equipment_4070_5440 = ET1002",
+    "discovery": {
+      "exposed_wafers": 44,
+      "comparison_wafers": 208,
+      "exposed_lots": 16,
+      "paired_lots": 16,
+      "mean_density_exposed": 4.638475,
+      "mean_density_comparison": 0.75556875,
+      "lot_adjusted_log_effect": 1.3393502574363523,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 5.357401029745409
+    },
+    "validation": {
+      "exposed_wafers": 12,
+      "comparison_wafers": 86,
+      "exposed_lots": 5,
+      "paired_lots": 5,
+      "mean_density_exposed": 5.334416666666667,
+      "mean_density_comparison": 0.9089581395348836,
+      "lot_adjusted_log_effect": 1.3603776875472449,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.20930232558139536,
+      "p_lot_signflip": 0.0625,
+      "log_effect_ci_low": 1.2293267506576602,
+      "log_effect_ci_high": 1.4812970755017134,
+      "adequate_validation_support": true,
+      "q_bh": 0.09868421052631579
+    },
+    "validation_lot_effects": {
+      "4-1234505": 1.2650165058913392,
+      "4-1234507": 1.4405252587371495,
+      "4-1234508": 1.5415174062308792,
+      "4-1234521": 1.4414626531548296,
+      "4-1234523": 1.1133666137220273
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F009"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "robot_4074_5440",
+        "op": "ne",
+        "value": "A"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND robot_4074_5440 != A AND equipment_4070_5440 = ET1002",
+    "discovery": {
+      "exposed_wafers": 37,
+      "comparison_wafers": 215,
+      "exposed_lots": 16,
+      "paired_lots": 16,
+      "mean_density_exposed": 4.4232,
+      "mean_density_comparison": 0.9190362790697675,
+      "lot_adjusted_log_effect": 1.2483272486543375,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 4.99330899461735
+    },
+    "validation": {
+      "exposed_wafers": 15,
+      "comparison_wafers": 83,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.576346666666667,
+      "mean_density_comparison": 0.8860024096385543,
+      "lot_adjusted_log_effect": 1.2616255558158247,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.18072289156626506,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.207840567820044,
+      "log_effect_ci_high": 1.3089813781970325,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.278120473778538,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.3440716829057582,
+      "4-1234507": 1.1991254936228124,
+      "4-1234508": 1.2971510542604272,
+      "4-1234521": 1.1182197044512154,
+      "4-1234523": 1.3222637489003533
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F010"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "ne",
+        "value": "ET1001"
+      },
+      {
+        "feature": "pressure_4070_5440",
+        "op": "gt",
+        "value": 2.0358243703915657
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 != ET1001 AND pressure_4070_5440 > 2.03582",
+    "discovery": {
+      "exposed_wafers": 25,
+      "comparison_wafers": 205,
+      "exposed_lots": 15,
+      "paired_lots": 15,
+      "mean_density_exposed": 4.747072,
+      "mean_density_comparison": 1.04318,
+      "lot_adjusted_log_effect": 1.2675688953266686,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 4.90927322177072
+    },
+    "validation": {
+      "exposed_wafers": 9,
+      "comparison_wafers": 82,
+      "exposed_lots": 3,
+      "paired_lots": 3,
+      "mean_density_exposed": 4.810866666666666,
+      "mean_density_comparison": 1.009359756097561,
+      "lot_adjusted_log_effect": 1.3864444586870845,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.21951219512195122,
+      "p_lot_signflip": 0.25,
+      "log_effect_ci_low": 1.264427565937487,
+      "log_effect_ci_high": 1.4534431569689366,
+      "adequate_validation_support": true,
+      "q_bh": 0.32608695652173914
+    },
+    "validation_lot_effects": {
+      "4-1234505": 1.264427565937487,
+      "4-1234521": 1.4414626531548296,
+      "4-1234523": 1.4534431569689366
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F011"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "ne",
+        "value": "ET1001"
+      },
+      {
+        "feature": "pressure_4070_5440",
+        "op": "le",
+        "value": 2.0358243703915657
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 != ET1001 AND pressure_4070_5440 <= 2.03582",
+    "discovery": {
+      "exposed_wafers": 32,
+      "comparison_wafers": 198,
+      "exposed_lots": 14,
+      "paired_lots": 14,
+      "mean_density_exposed": 4.3758375,
+      "mean_density_comparison": 0.972231818181818,
+      "lot_adjusted_log_effect": 1.2039013672652423,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 4.504586443775241
+    },
+    "validation": {
+      "exposed_wafers": 9,
+      "comparison_wafers": 82,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 4.819622222222223,
+      "mean_density_comparison": 1.008398780487805,
+      "lot_adjusted_log_effect": 1.2536674839223652,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.21951219512195122,
+      "p_lot_signflip": 0.03125,
+      "log_effect_ci_low": 1.1008684080104285,
+      "log_effect_ci_high": 1.406270135664431,
+      "adequate_validation_support": true,
+      "q_bh": 0.0625
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.2597216594158058,
+      "4-1234504": 1.2572405120069121,
+      "4-1234505": 0.9259044338687114,
+      "4-1234507": 1.5109272033910688,
+      "4-1234508": 1.4499913904004775,
+      "4-1234521": 1.1182197044512154
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F012"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      },
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__position_fraction_observed_max",
+        "op": "le",
+        "value": 0.613186338026039
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002 AND equipment_4070_5440 = ET1002 AND proc_seq_4074_5440__position_fraction_observed_max <= 0.613186",
+    "discovery": {
+      "exposed_wafers": 30,
+      "comparison_wafers": 222,
+      "exposed_lots": 15,
+      "paired_lots": 15,
+      "mean_density_exposed": 4.2123833333333325,
+      "mean_density_comparison": 1.0580166666666668,
+      "lot_adjusted_log_effect": 1.1427280970874,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 4.425766889262793
+    },
+    "validation": {
+      "exposed_wafers": 12,
+      "comparison_wafers": 86,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 4.208491666666666,
+      "mean_density_comparison": 1.066063953488372,
+      "lot_adjusted_log_effect": 1.159010409589148,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.20930232558139536,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 1.0751154491337112,
+      "log_effect_ci_high": 1.2376294348513235,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1778842678945072,
+      "4-1234504": 1.2724267327916703,
+      "4-1234505": 1.090075137824145,
+      "4-1234507": 0.9572369969785202,
+      "4-1234508": 1.2971510542604272,
+      "4-1234521": 1.1119004135628638,
+      "4-1234523": 1.206398263811903
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F013"
+  },
+  {
+    "kind": "equipment_single",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2002"
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2002",
+    "discovery": {
+      "exposed_wafers": 115,
+      "comparison_wafers": 137,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 2.681848695652174,
+      "mean_density_comparison": 0.3856832116788321,
+      "lot_adjusted_log_effect": 0.8316210911831186,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 3.5282694777200354
+    },
+    "validation": {
+      "exposed_wafers": 45,
+      "comparison_wafers": 53,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.558433333333334,
+      "mean_density_comparison": 0.5104509433962264,
+      "lot_adjusted_log_effect": 0.6854144915956029,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 0.5333333333333333,
+      "bad_rate_comparison": 0.11320754716981132,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 0.3630277567664422,
+      "log_effect_ci_high": 1.0009492428622822,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.3135916228008601,
+      "4-1234504": 0.3004472261909226,
+      "4-1234505": 1.1054888070517628,
+      "4-1234507": 0.10846892358238913,
+      "4-1234508": 0.6016575884320463,
+      "4-1234521": 1.1935421537834767,
+      "4-1234523": 1.174705119327762
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F014"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2001"
+      },
+      {
+        "feature": "robot_4074_5440",
+        "op": "eq",
+        "value": "A"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 6.590762646212598
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2001 AND robot_4074_5440 = A AND proc_seq_4074_5440__positions_from_end_observed_max <= 6.59076",
+    "discovery": {
+      "exposed_wafers": 19,
+      "comparison_wafers": 233,
+      "exposed_lots": 13,
+      "paired_lots": 13,
+      "mean_density_exposed": 3.935142105263157,
+      "mean_density_comparison": 1.2295429184549358,
+      "lot_adjusted_log_effect": 0.9555870902909549,
+      "positive_lot_fraction": 0.9230769230769231,
+      "discovery_rank_score": 3.18038607896813
+    },
+    "validation": {
+      "exposed_wafers": 10,
+      "comparison_wafers": 88,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 3.53975,
+      "mean_density_comparison": 1.2134761363636364,
+      "lot_adjusted_log_effect": 0.7093883728740372,
+      "positive_lot_fraction": 0.6666666666666666,
+      "bad_rate_exposed": 0.7,
+      "bad_rate_comparison": 0.26136363636363635,
+      "p_lot_signflip": 0.125,
+      "log_effect_ci_low": 0.08672417761336042,
+      "log_effect_ci_high": 1.265010690178644,
+      "adequate_validation_support": true,
+      "q_bh": 0.17857142857142858
+    },
+    "validation_lot_effects": {
+      "4-1234503": -0.4481218794753903,
+      "4-1234505": 0.6002736718617822,
+      "4-1234507": -0.01857118741871444,
+      "4-1234508": 1.6522580494271446,
+      "4-1234521": 1.3571249691273746,
+      "4-1234523": 1.1133666137220273
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F015"
+  },
+  {
+    "kind": "equipment_single",
+    "terms": [
+      {
+        "feature": "equipment_4070_5440",
+        "op": "eq",
+        "value": "ET1002"
+      }
+    ],
+    "rule": "equipment_4070_5440 = ET1002",
+    "discovery": {
+      "exposed_wafers": 131,
+      "comparison_wafers": 121,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 2.379576335877863,
+      "mean_density_comparison": 0.40931157024793385,
+      "lot_adjusted_log_effect": 0.7306047723372393,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 3.0996935333214934
+    },
+    "validation": {
+      "exposed_wafers": 46,
+      "comparison_wafers": 52,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.4496891304347828,
+      "mean_density_comparison": 0.5672634615384616,
+      "lot_adjusted_log_effect": 0.6508337662545084,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 0.5,
+      "bad_rate_comparison": 0.1346153846153846,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 0.3767111885227768,
+      "log_effect_ci_high": 0.9486951892075612,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.543177147020127,
+      "4-1234504": 0.13337220824424129,
+      "4-1234505": 0.5931187424007629,
+      "4-1234507": 1.4405252587371495,
+      "4-1234508": 0.8026816423685336,
+      "4-1234521": 0.31339350488432544,
+      "4-1234523": 0.7295678601264188
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F016"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 4.121234564167091
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 14.414855973434282
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2002 AND proc_seq_4074_5440__positions_from_end_observed_max <= 4.12123 AND queue_5440_to_5450_hours > 14.4149",
+    "discovery": {
+      "exposed_wafers": 9,
+      "comparison_wafers": 243,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.9095555555555555,
+      "mean_density_comparison": 1.3788691358024692,
+      "lot_adjusted_log_effect": 0.6965089119999185,
+      "positive_lot_fraction": 1.0,
+      "discovery_rank_score": 1.842789367091956
+    },
+    "validation": {
+      "exposed_wafers": 4,
+      "comparison_wafers": 94,
+      "exposed_lots": 2,
+      "paired_lots": 2,
+      "mean_density_exposed": 2.8932,
+      "mean_density_comparison": 1.389474468085106,
+      "lot_adjusted_log_effect": 0.7754909500305327,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 1.0,
+      "bad_rate_comparison": 0.2765957446808511,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.9346334953062245,
+      "4-1234507": 0.616348404754841
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F017"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2001"
+      },
+      {
+        "feature": "robot_4074_5440",
+        "op": "eq",
+        "value": "A"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "gt",
+        "value": 6.590762646212598
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2001 AND robot_4074_5440 = A AND proc_seq_4074_5440__positions_from_end_observed_max > 6.59076",
+    "discovery": {
+      "exposed_wafers": 16,
+      "comparison_wafers": 236,
+      "exposed_lots": 11,
+      "paired_lots": 11,
+      "mean_density_exposed": 2.9686624999999998,
+      "mean_density_comparison": 1.3294601694915256,
+      "lot_adjusted_log_effect": 0.6708890297625018,
+      "positive_lot_fraction": 0.8181818181818182,
+      "discovery_rank_score": 1.8205258808354687
+    },
+    "validation": {
+      "exposed_wafers": 4,
+      "comparison_wafers": 94,
+      "exposed_lots": 2,
+      "paired_lots": 2,
+      "mean_density_exposed": 1.2168,
+      "mean_density_comparison": 1.4608106382978725,
+      "lot_adjusted_log_effect": -0.30288709112045853,
+      "positive_lot_fraction": 0.0,
+      "bad_rate_exposed": 0.25,
+      "bad_rate_comparison": 0.30851063829787234,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": -0.42104838800764255,
+      "4-1234507": -0.1847257942332745
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F018"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 3.0
+      }
+    ],
+    "rule": "proc_seq_4074_5440__positions_from_end_observed_max <= 3",
+    "discovery": {
+      "exposed_wafers": 72,
+      "comparison_wafers": 180,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 2.323095833333333,
+      "mean_density_comparison": 1.077712777777778,
+      "lot_adjusted_log_effect": 0.42669208307051437,
+      "positive_lot_fraction": 0.8333333333333334,
+      "discovery_rank_score": 1.508584327088872
+    },
+    "validation": {
+      "exposed_wafers": 28,
+      "comparison_wafers": 70,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.357982142857143,
+      "mean_density_comparison": 1.0879985714285716,
+      "lot_adjusted_log_effect": 0.4037986872409058,
+      "positive_lot_fraction": 0.8571428571428571,
+      "bad_rate_exposed": 0.5,
+      "bad_rate_comparison": 0.22857142857142856,
+      "p_lot_signflip": 0.046875,
+      "log_effect_ci_low": 0.11342617930118504,
+      "log_effect_ci_high": 0.7537263014051568,
+      "adequate_validation_support": true,
+      "q_bh": 0.08272058823529412
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.799200383555641,
+      "4-1234504": 0.01649421223721248,
+      "4-1234505": 0.2083701786519936,
+      "4-1234507": 1.2359921034029422,
+      "4-1234508": 0.17853788122246306,
+      "4-1234521": 0.45519607562650705,
+      "4-1234523": -0.0672000240104188
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F019"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "gt",
+        "value": 11.0
+      }
+    ],
+    "rule": "proc_seq_4074_5440 > 11",
+    "discovery": {
+      "exposed_wafers": 54,
+      "comparison_wafers": 198,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 2.3867,
+      "mean_density_comparison": 1.1735828282828284,
+      "lot_adjusted_log_effect": 0.4247872610078706,
+      "positive_lot_fraction": 0.7777777777777778,
+      "discovery_rank_score": 1.401726446494851
+    },
+    "validation": {
+      "exposed_wafers": 21,
+      "comparison_wafers": 77,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.8220714285714283,
+      "mean_density_comparison": 1.076881818181818,
+      "lot_adjusted_log_effect": 0.5367761297282346,
+      "positive_lot_fraction": 1.0,
+      "bad_rate_exposed": 0.5714285714285714,
+      "bad_rate_comparison": 0.23376623376623376,
+      "p_lot_signflip": 0.015625,
+      "log_effect_ci_low": 0.2303739156559232,
+      "log_effect_ci_high": 0.8948160102009382,
+      "adequate_validation_support": true,
+      "q_bh": 0.04261363636363636
+    },
+    "validation_lot_effects": {
+      "4-1234503": 1.1452605992547187,
+      "4-1234504": 0.13698704756456637,
+      "4-1234505": 0.5271767174543621,
+      "4-1234507": 1.276978089256639,
+      "4-1234508": 0.3423431733647136,
+      "4-1234521": 0.2429643248355403,
+      "4-1234523": 0.08572295636710203
+    },
+    "status": "heldout_association_q_le_0.05",
+    "finding_id": "F020"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2001"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 14.637738691885403
+      },
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "gt",
+        "value": 8.155588663255603
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2001 AND queue_5440_to_5450_hours > 14.6377 AND proc_seq_4074_5440 > 8.15559",
+    "discovery": {
+      "exposed_wafers": 10,
+      "comparison_wafers": 242,
+      "exposed_lots": 8,
+      "paired_lots": 8,
+      "mean_density_exposed": 2.6348,
+      "mean_density_comparison": 1.383897520661157,
+      "lot_adjusted_log_effect": 0.5611064915837636,
+      "positive_lot_fraction": 0.875,
+      "discovery_rank_score": 1.3886677180833509
+    },
+    "validation": {
+      "exposed_wafers": 5,
+      "comparison_wafers": 93,
+      "exposed_lots": 3,
+      "paired_lots": 3,
+      "mean_density_exposed": 2.35252,
+      "mean_density_comparison": 1.4023741935483869,
+      "lot_adjusted_log_effect": 0.3888034212437233,
+      "positive_lot_fraction": 0.6666666666666666,
+      "bad_rate_exposed": 0.8,
+      "bad_rate_comparison": 0.27956989247311825,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.9346334953062245,
+      "4-1234507": 0.616348404754841,
+      "4-1234508": -0.38457163632989544
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F021"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2002"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 16.16003291785634
+      },
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "gt",
+        "value": 8.121514238473733
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2002 AND queue_5440_to_5450_hours > 16.16 AND proc_seq_4074_5440 > 8.12151",
+    "discovery": {
+      "exposed_wafers": 9,
+      "comparison_wafers": 243,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.599033333333333,
+      "mean_density_comparison": 1.3903699588477365,
+      "lot_adjusted_log_effect": 0.5689537779937106,
+      "positive_lot_fraction": 0.8571428571428571,
+      "discovery_rank_score": 1.2902658891960102
+    },
+    "validation": {
+      "exposed_wafers": 3,
+      "comparison_wafers": 95,
+      "exposed_lots": 3,
+      "paired_lots": 3,
+      "mean_density_exposed": 1.9961000000000002,
+      "mean_density_comparison": 1.4336326315789474,
+      "lot_adjusted_log_effect": 0.3501447826381399,
+      "positive_lot_fraction": 0.6666666666666666,
+      "bad_rate_exposed": 0.6666666666666666,
+      "bad_rate_comparison": 0.29473684210526313,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.8586248670545013,
+      "4-1234507": 0.5763811171898139,
+      "4-1234508": -0.38457163632989544
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F022"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 15.416227870047152
+      }
+    ],
+    "rule": "queue_5440_to_5450_hours > 15.4162",
+    "discovery": {
+      "exposed_wafers": 63,
+      "comparison_wafers": 189,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 2.163204761904762,
+      "mean_density_comparison": 1.1903137566137567,
+      "lot_adjusted_log_effect": 0.34138134603626447,
+      "positive_lot_fraction": 0.7222222222222222,
+      "discovery_rank_score": 1.046036613928947
+    },
+    "validation": {
+      "exposed_wafers": 26,
+      "comparison_wafers": 72,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 2.527934615384616,
+      "mean_density_comparison": 1.0619041666666666,
+      "lot_adjusted_log_effect": 0.4794819200689119,
+      "positive_lot_fraction": 0.8571428571428571,
+      "bad_rate_exposed": 0.5384615384615384,
+      "bad_rate_comparison": 0.2222222222222222,
+      "p_lot_signflip": 0.0625,
+      "log_effect_ci_low": 0.09806247237427214,
+      "log_effect_ci_high": 0.7951608957016891,
+      "adequate_validation_support": true,
+      "q_bh": 0.09868421052631579
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.6146431740327016,
+      "4-1234504": 0.376270526459704,
+      "4-1234505": 1.0664143959265298,
+      "4-1234507": 0.8794822890536791,
+      "4-1234508": 0.68666347376101,
+      "4-1234521": 0.26050521873878985,
+      "4-1234523": -0.5276056374900314
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F023"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "eq",
+        "value": "CV2001"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 13.276096235303436
+      },
+      {
+        "feature": "proc_seq_4074_5440__position_fraction_observed_max",
+        "op": "gt",
+        "value": 0.6386301457383307
+      }
+    ],
+    "rule": "equipment_4070_5450 = CV2001 AND queue_5440_to_5450_hours > 13.2761 AND proc_seq_4074_5440__position_fraction_observed_max > 0.63863",
+    "discovery": {
+      "exposed_wafers": 11,
+      "comparison_wafers": 241,
+      "exposed_lots": 9,
+      "paired_lots": 9,
+      "mean_density_exposed": 2.4094363636363636,
+      "mean_density_comparison": 1.3889933609958507,
+      "lot_adjusted_log_effect": 0.4404691965460372,
+      "positive_lot_fraction": 0.7777777777777778,
+      "discovery_rank_score": 1.0277614586074202
+    },
+    "validation": {
+      "exposed_wafers": 7,
+      "comparison_wafers": 91,
+      "exposed_lots": 5,
+      "paired_lots": 5,
+      "mean_density_exposed": 2.5132285714285714,
+      "mean_density_comparison": 1.3691296703296703,
+      "lot_adjusted_log_effect": 0.5489500751263827,
+      "positive_lot_fraction": 0.8,
+      "bad_rate_exposed": 0.8571428571428571,
+      "bad_rate_comparison": 0.26373626373626374,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.9346334953062245,
+      "4-1234504": 0.9723221002235648,
+      "4-1234505": 0.6060180116771791,
+      "4-1234507": 0.616348404754841,
+      "4-1234508": -0.38457163632989544
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F024"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "proc_seq_4074_5440",
+        "op": "gt",
+        "value": 7.5
+      }
+    ],
+    "rule": "proc_seq_4074_5440 > 7.5",
+    "discovery": {
+      "exposed_wafers": 126,
+      "comparison_wafers": 126,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 1.8319658730158732,
+      "mean_density_comparison": 1.0351071428571428,
+      "lot_adjusted_log_effect": 0.2785669863083709,
+      "positive_lot_fraction": 0.8333333333333334,
+      "discovery_rank_score": 0.9848830251667461
+    },
+    "validation": {
+      "exposed_wafers": 49,
+      "comparison_wafers": 49,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 1.8758489795918367,
+      "mean_density_comparison": 1.0258530612244898,
+      "lot_adjusted_log_effect": 0.2840245623078763,
+      "positive_lot_fraction": 0.8571428571428571,
+      "bad_rate_exposed": 0.40816326530612246,
+      "bad_rate_comparison": 0.20408163265306123,
+      "p_lot_signflip": 0.078125,
+      "log_effect_ci_low": 0.06367098207479115,
+      "log_effect_ci_high": 0.5143428856380903,
+      "adequate_validation_support": true,
+      "q_bh": 0.1171875
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.3352502415737707,
+      "4-1234504": 0.11841259043177128,
+      "4-1234505": 0.3967598820999245,
+      "4-1234507": 0.44698738245532227,
+      "4-1234508": -0.16369153671988862,
+      "4-1234521": 0.8396883125546728,
+      "4-1234523": 0.014765063759561103
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F025"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 10.0
+      }
+    ],
+    "rule": "proc_seq_4074_5440__positions_from_end_observed_max <= 10",
+    "discovery": {
+      "exposed_wafers": 198,
+      "comparison_wafers": 54,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 1.6055333333333333,
+      "mean_density_comparison": 0.8028814814814816,
+      "lot_adjusted_log_effect": 0.2861011370101204,
+      "positive_lot_fraction": 0.7777777777777778,
+      "discovery_rank_score": 0.9440855857301756
+    },
+    "validation": {
+      "exposed_wafers": 77,
+      "comparison_wafers": 21,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 1.6839974025974023,
+      "mean_density_comparison": 0.5959809523809524,
+      "lot_adjusted_log_effect": 0.3804652688703732,
+      "positive_lot_fraction": 0.8571428571428571,
+      "bad_rate_exposed": 0.36363636363636365,
+      "bad_rate_comparison": 0.09523809523809523,
+      "p_lot_signflip": 0.03125,
+      "log_effect_ci_low": 0.16746882024464035,
+      "log_effect_ci_high": 0.5785134301890044,
+      "adequate_validation_support": true,
+      "q_bh": 0.0625
+    },
+    "validation_lot_effects": {
+      "4-1234503": -0.1340734572575354,
+      "4-1234504": 0.33602323770680237,
+      "4-1234505": 0.16545883421553598,
+      "4-1234507": 0.7950258804474016,
+      "4-1234508": 0.4278023454176578,
+      "4-1234521": 0.5077811524614942,
+      "4-1234523": 0.5652388891012557
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F026"
+  },
+  {
+    "kind": "numeric_range",
+    "terms": [
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 9.904516099444583
+      }
+    ],
+    "rule": "queue_5440_to_5450_hours > 9.90452",
+    "discovery": {
+      "exposed_wafers": 126,
+      "comparison_wafers": 126,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 1.7351460317460314,
+      "mean_density_comparison": 1.1319269841269841,
+      "lot_adjusted_log_effect": 0.21156232807691341,
+      "positive_lot_fraction": 0.8333333333333334,
+      "discovery_rank_score": 0.747985784133993
+    },
+    "validation": {
+      "exposed_wafers": 51,
+      "comparison_wafers": 47,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 1.9710745098039215,
+      "mean_density_comparison": 0.8863531914893615,
+      "lot_adjusted_log_effect": 0.42348796384535586,
+      "positive_lot_fraction": 0.8571428571428571,
+      "bad_rate_exposed": 0.43137254901960786,
+      "bad_rate_comparison": 0.1702127659574468,
+      "p_lot_signflip": 0.046875,
+      "log_effect_ci_low": 0.14865212655909138,
+      "log_effect_ci_high": 0.6439174888452902,
+      "adequate_validation_support": true,
+      "q_bh": 0.08272058823529412
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.2520134431736573,
+      "4-1234504": 0.5653479424470166,
+      "4-1234505": 0.814136770832091,
+      "4-1234507": 0.7206298462083817,
+      "4-1234508": 0.35960423061602337,
+      "4-1234521": 0.524866587502694,
+      "4-1234523": -0.27218307386237217
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F027"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2002"
+      },
+      {
+        "feature": "proc_seq_4074_5440__positions_from_end_observed_max",
+        "op": "le",
+        "value": 3.3709080048701296
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 10.88529331377721
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2002 AND proc_seq_4074_5440__positions_from_end_observed_max <= 3.37091 AND queue_5440_to_5450_hours > 10.8853",
+    "discovery": {
+      "exposed_wafers": 8,
+      "comparison_wafers": 244,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 2.2149,
+      "mean_density_comparison": 1.4079180327868854,
+      "lot_adjusted_log_effect": 0.4252029168661365,
+      "positive_lot_fraction": 0.6666666666666666,
+      "discovery_rank_score": 0.694353455643393
+    },
+    "validation": {
+      "exposed_wafers": 7,
+      "comparison_wafers": 91,
+      "exposed_lots": 4,
+      "paired_lots": 4,
+      "mean_density_exposed": 1.7393285714285718,
+      "mean_density_comparison": 1.4286604395604396,
+      "lot_adjusted_log_effect": 0.1412521848695523,
+      "positive_lot_fraction": 0.5,
+      "bad_rate_exposed": 0.5714285714285714,
+      "bad_rate_comparison": 0.2857142857142857,
+      "p_lot_signflip": null,
+      "log_effect_ci_low": null,
+      "log_effect_ci_high": null,
+      "adequate_validation_support": false,
+      "q_bh": null
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.9346334953062245,
+      "4-1234507": 0.616348404754841,
+      "4-1234521": -0.5007686431548568,
+      "4-1234523": -0.4852045174279994
+    },
+    "status": "insufficient_validation_support",
+    "finding_id": "F028"
+  },
+  {
+    "kind": "tree_rule",
+    "terms": [
+      {
+        "feature": "equipment_4070_5450",
+        "op": "ne",
+        "value": "CV2002"
+      },
+      {
+        "feature": "queue_5440_to_5450_hours",
+        "op": "gt",
+        "value": 12.202094960604297
+      },
+      {
+        "feature": "proc_seq_4074_5440__position_fraction_observed_max",
+        "op": "gt",
+        "value": 0.5898291670405627
+      }
+    ],
+    "rule": "equipment_4070_5450 != CV2002 AND queue_5440_to_5450_hours > 12.2021 AND proc_seq_4074_5440__position_fraction_observed_max > 0.589829",
+    "discovery": {
+      "exposed_wafers": 13,
+      "comparison_wafers": 239,
+      "exposed_lots": 11,
+      "paired_lots": 11,
+      "mean_density_exposed": 2.0712999999999995,
+      "mean_density_comparison": 1.3988464435146444,
+      "lot_adjusted_log_effect": 0.2721877687513039,
+      "positive_lot_fraction": 0.6363636363636364,
+      "discovery_rank_score": 0.5744739009367893
+    },
+    "validation": {
+      "exposed_wafers": 8,
+      "comparison_wafers": 90,
+      "exposed_lots": 6,
+      "paired_lots": 6,
+      "mean_density_exposed": 2.2204125,
+      "mean_density_comparison": 1.3824455555555557,
+      "lot_adjusted_log_effect": 0.37399695541284284,
+      "positive_lot_fraction": 0.6666666666666666,
+      "bad_rate_exposed": 0.75,
+      "bad_rate_comparison": 0.26666666666666666,
+      "p_lot_signflip": 0.1875,
+      "log_effect_ci_low": -0.09138569042291407,
+      "log_effect_ci_high": 0.8322803443103945,
+      "adequate_validation_support": true,
+      "q_bh": 0.2556818181818182
+    },
+    "validation_lot_effects": {
+      "4-1234503": 0.9346334953062245,
+      "4-1234504": 0.9723221002235648,
+      "4-1234505": 0.6060180116771791,
+      "4-1234507": 0.616348404754841,
+      "4-1234508": -0.38457163632989544,
+      "4-1234521": -0.5007686431548568
+    },
+    "status": "positive_direction_exploratory",
+    "finding_id": "F029"
+  },
+  {
+    "kind": "category_single",
+    "terms": [
+      {
+        "feature": "robot_4074_5440",
+        "op": "eq",
+        "value": "A"
+      }
+    ],
+    "rule": "robot_4074_5440 = A",
+    "discovery": {
+      "exposed_wafers": 85,
+      "comparison_wafers": 167,
+      "exposed_lots": 18,
+      "paired_lots": 18,
+      "mean_density_exposed": 1.688334117647059,
+      "mean_density_comparison": 1.3038491017964073,
+      "lot_adjusted_log_effect": 0.10769914279773961,
+      "positive_lot_fraction": 0.5555555555555556,
+      "discovery_rank_score": 0.25384931400086663
+    },
+    "validation": {
+      "exposed_wafers": 39,
+      "comparison_wafers": 59,
+      "exposed_lots": 7,
+      "paired_lots": 7,
+      "mean_density_exposed": 1.30114358974359,
+      "mean_density_comparison": 1.5498101694915252,
+      "lot_adjusted_log_effect": -0.15134326377246346,
+      "positive_lot_fraction": 0.42857142857142855,
+      "bad_rate_exposed": 0.2564102564102564,
+      "bad_rate_comparison": 0.3389830508474576,
+      "p_lot_signflip": 0.40625,
+      "log_effect_ci_low": -0.3839246686733228,
+      "log_effect_ci_high": 0.09078420803809387,
+      "adequate_validation_support": true,
+      "q_bh": 0.5078125
+    },
+    "validation_lot_effects": {
+      "4-1234503": -0.33751044237850597,
+      "4-1234504": -0.3810431332352558,
+      "4-1234505": -0.7382085252277454,
+      "4-1234507": 0.016003145488815207,
+      "4-1234508": 0.042944727125119986,
+      "4-1234521": 0.4140812858904939,
+      "4-1234523": -0.07566990407016638
+    },
+    "status": "direction_not_repeated",
+    "finding_id": "F030"
+  }
+]

@@ -1,0 +1,11 @@
+﻿set,feature,observed_wafers,observed_lots,minimum,maximum,unique_values
+discovery,boatslot_4074_5440,252,18,1.0,99.0,90
+discovery,proc_seq_4074_5440,252,18,1.0,14.0,14
+discovery,queue_5440_to_5450_hours,252,18,0.5614252845450001,19.925252231851942,252
+discovery,proc_seq_4074_5440__position_fraction_observed_max,252,18,0.07142857142857142,1.0,14
+discovery,proc_seq_4074_5440__positions_from_end_observed_max,252,18,0.0,13.0,14
+validation,boatslot_4074_5440,98,7,1.0,98.0,57
+validation,proc_seq_4074_5440,98,7,1.0,14.0,14
+validation,queue_5440_to_5450_hours,98,7,0.5937371311399999,19.851534754746943,98
+validation,proc_seq_4074_5440__position_fraction_observed_max,98,7,0.07142857142857142,1.0,14
+validation,proc_seq_4074_5440__positions_from_end_observed_max,98,7,0.0,13.0,14

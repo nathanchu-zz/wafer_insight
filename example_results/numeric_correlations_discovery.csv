@@ -1,0 +1,7 @@
+﻿feature,spearman_raw,spearman_lot_device_centered_log_target,observed_wafers,note
+boatslot_4074_5440,0.02420294716922741,0.00972964521690213,252,"Discovery data only. Descriptive, not a significance test."
+proc_seq_4074_5440,0.20746160760786142,0.26291582457300927,252,"Discovery data only. Descriptive, not a significance test."
+pressure_4070_5440,0.0224134109124024,-0.03528512497565089,230,"Discovery data only. Descriptive, not a significance test."
+queue_5440_to_5450_hours,0.0871678064731202,0.14679621435207788,252,"Discovery data only. Descriptive, not a significance test."
+proc_seq_4074_5440__position_fraction_observed_max,0.20746160760786142,0.26291582457300927,252,"Discovery data only. Descriptive, not a significance test."
+proc_seq_4074_5440__positions_from_end_observed_max,-0.20746160760786142,-0.26291582457300927,252,"Discovery data only. Descriptive, not a significance test."

@@ -1,0 +1,102 @@
+{
+  "version": "1.0.0",
+  "status": "analysis_complete",
+  "created_utc": "2026-10-05T23:26:57.164746+00:00",
+  "input_sha256": "6f00189ccca64f8bbf2039fbcd7e0375dbe195ee85f61bda89d58840f0c10188",
+  "input_rows": 350,
+  "wafers": 350,
+  "lots": 25,
+  "features": 10,
+  "threshold": 2.0,
+  "discovery_lots": [
+    "4-1234500",
+    "4-1234501",
+    "4-1234502",
+    "4-1234506",
+    "4-1234509",
+    "4-1234510",
+    "4-1234511",
+    "4-1234512",
+    "4-1234513",
+    "4-1234514",
+    "4-1234515",
+    "4-1234516",
+    "4-1234517",
+    "4-1234518",
+    "4-1234519",
+    "4-1234520",
+    "4-1234522",
+    "4-1234524"
+  ],
+  "validation_lots": [
+    "4-1234503",
+    "4-1234504",
+    "4-1234505",
+    "4-1234507",
+    "4-1234508",
+    "4-1234521",
+    "4-1234523"
+  ],
+  "discovery_cv": [
+    {
+      "model": "extra",
+      "mae_density": 0.2790806559530675,
+      "r2_density": 0.9036400726501627,
+      "mae_log1p": 0.10404263732172236,
+      "baseline_mae_density": 1.24286746031746,
+      "baseline_mae_log1p": 0.4560729156698117
+    },
+    {
+      "model": "forest",
+      "mae_density": 0.2561479518135662,
+      "r2_density": 0.9143355447533258,
+      "mae_log1p": 0.09748963527345518,
+      "baseline_mae_density": 1.24286746031746,
+      "baseline_mae_log1p": 0.4560729156698117
+    }
+  ],
+  "holdout_regression": {
+    "mae_density": 0.21694675084515702,
+    "r2_density": 0.9330540221056562,
+    "mae_log1p": 0.08401330528674436,
+    "baseline_mae_density": 1.258931632653061,
+    "baseline_mae_log1p": 0.4557098472954941
+  },
+  "holdout_classification": {
+    "available": true,
+    "threshold": 2.0,
+    "roc_auc": 0.9970588235294118,
+    "average_precision": 0.9944444444444445,
+    "baseline_average_precision_prevalence": 0.30612244897959184,
+    "note": "Fixed ExtraTrees classifier; probabilities are uncalibrated investigation scores."
+  },
+  "search": {
+    "equipment_pairs_tested": 4,
+    "tree_paths_tested": 474,
+    "supported_discovery_candidates": 87,
+    "locked_validation_candidates": 30
+  },
+  "notes": [
+    "X/no-data and no-wafer are indistinguishable in this input. Missingness associations may reflect route or logging behavior.",
+    "Raw wafer/lot/run/batch/carrier IDs and raw absolute timestamps are not predictors.",
+    "Lot grouping is the validation unit. Shared cross-lot equipment runs can still create dependence; this program does not claim to isolate every run-level confounder.",
+    "Sorter exclusion: entire steps containing ST equipment are excluded, including their parameters; no sorter category or sorter-missingness feature enters the models.",
+    "Relative sequence uses the maximum among supplied inspected wafers when actual totals are absent. It is not proof of the true end of a complete lot/run.",
+    "Selected forest by discovery-lot grouped CV log-scale MAE; final validation lots were not used for selection."
+  ],
+  "sampling_cohorts": [
+    {
+      "inspection_coverage": "UNKNOWN",
+      "sampling_scheme": "UNKNOWN",
+      "inspected_wafers": 350,
+      "lots": 25
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  }
+}
